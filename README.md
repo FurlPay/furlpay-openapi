@@ -1,5 +1,7 @@
 # Furlpay OpenAPI Specification
 
+![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI%203.1-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 The unified [OpenAPI 3.1](https://spec.openapis.org/oas/v3.1.0) schema for the
