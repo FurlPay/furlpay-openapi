@@ -1,0 +1,6 @@
+info:
+  name: Investing
+  type: folder
+
+request:
+  auth: inherit

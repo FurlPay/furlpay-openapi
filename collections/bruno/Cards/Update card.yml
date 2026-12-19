@@ -1,0 +1,31 @@
+info:
+  name: Update card
+  type: http
+  seq: 2
+  tags:
+    - Cards
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/cards"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Updated card
+    request:
+      url: "{{baseUrl}}/api/cards"
+      method: PATCH
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

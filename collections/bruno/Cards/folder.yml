@@ -1,0 +1,6 @@
+info:
+  name: Cards
+  type: folder
+
+request:
+  auth: inherit

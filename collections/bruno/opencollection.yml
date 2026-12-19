@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+
+info:
+  name: Furlpay API
+
+request:
+  auth:
+    type: bearer
+    token: "{{process.env.FURLPAY_API_KEY}}"
+  variables:
+    - name: baseUrl
+      value: http://localhost:3000

@@ -1,0 +1,31 @@
+info:
+  name: List cards
+  type: http
+  seq: 1
+  tags:
+    - Cards
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/cards"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Cards
+    request:
+      url: "{{baseUrl}}/api/cards"
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

@@ -1,0 +1,55 @@
+info:
+  name: Real-time card controls (freeze / limits / channels / priority)
+  type: http
+  seq: 3
+  tags:
+    - Cards
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/cards/settings"
+  body:
+    type: json
+    data: |-
+      {
+        "cardId": "",
+        "freeze": false,
+        "limits": {
+          "daily": 0,
+          "perPurchase": 0
+        },
+        "priority": []
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Success
+    request:
+      url: "{{baseUrl}}/api/cards/settings"
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "cardId": "",
+            "freeze": false,
+            "limits": {
+              "daily": 0,
+              "perPurchase": 0
+            },
+            "priority": []
+          }
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

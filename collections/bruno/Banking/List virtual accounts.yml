@@ -1,0 +1,31 @@
+info:
+  name: List virtual accounts
+  type: http
+  seq: 1
+  tags:
+    - Banking
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/banking"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Accounts
+    request:
+      url: "{{baseUrl}}/api/banking"
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

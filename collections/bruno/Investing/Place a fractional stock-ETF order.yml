@@ -1,0 +1,49 @@
+info:
+  name: Place a fractional stock/ETF order
+  type: http
+  seq: 1
+  tags:
+    - Investing
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/investing/order"
+  body:
+    type: json
+    data: |-
+      {
+        "symbol": "",
+        "side": "buy",
+        "notional": 0,
+        "type": "market"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Order result
+    request:
+      url: "{{baseUrl}}/api/investing/order"
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "symbol": "",
+            "side": "buy",
+            "notional": 0,
+            "type": "market"
+          }
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

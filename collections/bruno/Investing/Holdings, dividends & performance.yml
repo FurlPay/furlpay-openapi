@@ -1,0 +1,31 @@
+info:
+  name: Holdings, dividends & performance
+  type: http
+  seq: 2
+  tags:
+    - Investing
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/investing/portfolio"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Portfolio
+    request:
+      url: "{{baseUrl}}/api/investing/portfolio"
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""
