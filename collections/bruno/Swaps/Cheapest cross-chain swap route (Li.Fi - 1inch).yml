@@ -1,0 +1,51 @@
+info:
+  name: Cheapest cross-chain swap route (Li.Fi / 1inch)
+  type: http
+  seq: 1
+  tags:
+    - Swaps
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/swaps"
+  body:
+    type: json
+    data: |-
+      {
+        "fromToken": "",
+        "toToken": "",
+        "fromChain": "",
+        "toChain": "",
+        "amountIn": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Swap quote
+    request:
+      url: "{{baseUrl}}/api/swaps"
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "fromToken": "",
+            "toToken": "",
+            "fromChain": "",
+            "toChain": "",
+            "amountIn": 0
+          }
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

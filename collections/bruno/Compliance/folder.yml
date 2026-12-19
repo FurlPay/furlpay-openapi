@@ -1,0 +1,6 @@
+info:
+  name: Compliance
+  type: folder
+
+request:
+  auth: inherit

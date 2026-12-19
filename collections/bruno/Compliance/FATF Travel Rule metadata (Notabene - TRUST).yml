@@ -1,0 +1,31 @@
+info:
+  name: FATF Travel Rule metadata (Notabene / TRUST)
+  type: http
+  seq: 2
+  tags:
+    - Compliance
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/compliance/travel-rule"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Travel Rule payload
+    request:
+      url: "{{baseUrl}}/api/compliance/travel-rule"
+      method: POST
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

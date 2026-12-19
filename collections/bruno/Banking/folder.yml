@@ -1,0 +1,6 @@
+info:
+  name: Banking
+  type: folder
+
+request:
+  auth: inherit

@@ -1,0 +1,6 @@
+info:
+  name: Swaps
+  type: folder
+
+request:
+  auth: inherit

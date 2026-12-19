@@ -1,0 +1,31 @@
+info:
+  name: Persona / Sumsub identity verification
+  type: http
+  seq: 1
+  tags:
+    - Compliance
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/compliance/kyc"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: KYC result
+    request:
+      url: "{{baseUrl}}/api/compliance/kyc"
+      method: POST
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

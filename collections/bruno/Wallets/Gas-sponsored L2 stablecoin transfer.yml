@@ -1,0 +1,75 @@
+info:
+  name: Gas-sponsored L2 stablecoin transfer
+  type: http
+  seq: 2
+  tags:
+    - Wallets
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/wallets/transfer"
+  body:
+    type: json
+    data: |-
+      {
+        "safeAddress": "",
+        "destination": "",
+        "amount": 0,
+        "token": "",
+        "chain": "",
+        "signature": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: 200 Response
+    description: Transaction hash
+    request:
+      url: "{{baseUrl}}/api/wallets/transfer"
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "safeAddress": "",
+            "destination": "",
+            "amount": 0,
+            "token": "",
+            "chain": "",
+            "signature": ""
+          }
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""
+  - name: 403 Response
+    description: Blocked by AML policy
+    request:
+      url: "{{baseUrl}}/api/wallets/transfer"
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "safeAddress": "",
+            "destination": "",
+            "amount": 0,
+            "token": "",
+            "chain": "",
+            "signature": ""
+          }
+    response:
+      status: 403
+      statusText: Forbidden
+      body:
+        type: text
+        data: ""
