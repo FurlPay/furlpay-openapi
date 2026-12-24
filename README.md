@@ -15,12 +15,12 @@ Use it to generate typed clients in languages we do not officially ship yet
 
 ```bash
 # TypeScript (fetch)
-npx openapi-generator-cli generate -i openapi.json -g typescript-fetch -o ./furlpay-ts
+npx @openapitools/openapi-generator-cli generate -i openapi.json -g typescript-fetch -o ./furlpay-ts
 
 # Ruby / PHP / Java
-npx openapi-generator-cli generate -i openapi.json -g ruby -o ./furlpay-ruby
-npx openapi-generator-cli generate -i openapi.json -g php  -o ./furlpay-php
-npx openapi-generator-cli generate -i openapi.json -g java -o ./furlpay-java
+npx @openapitools/openapi-generator-cli generate -i openapi.json -g ruby -o ./furlpay-ruby
+npx @openapitools/openapi-generator-cli generate -i openapi.json -g php  -o ./furlpay-php
+npx @openapitools/openapi-generator-cli generate -i openapi.json -g java -o ./furlpay-java
 ```
 
 The live spec is also served at [furlpay.com/openapi.json](https://furlpay.com/openapi.json).
